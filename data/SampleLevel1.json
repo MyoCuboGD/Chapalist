@@ -1,18 +1,18 @@
 {
-    "id": 57436521,
-    "name": "SampleLevel1",
-    "author": "LevelUploader",
-    "creators": ["Creator1", "Creator2", "Creator3"],
-    "verifier": "Verifier",
-    "verification": "https://www.youtube.com/watch?v=ISTl28wKSXc",
-    "percentToQualify": 56,
-    "password": "Not Copyable",
+    "id": 150507789,
+    "name": "Lop 1",
+    "author": "ZinxGDWP",
+    "creators": ["ZinxGDWP"],
+    "verifier": "ZinxGDWP",
+    "verification": "there is no video lol",
+    "percentToQualify": 20,
+    "password": "Copyable",
     "records": [
         {
-            "user": "Sample_Victor_1",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "user": "MyoCuboGD",
+            "link": "https://youtu.be/dZyBX4ZxGi8?si=n-MGGevPTPHuHkOa",
             "percent": 100,
-            "hz": 360
+            "hz": 480
         }
     ]
 }
