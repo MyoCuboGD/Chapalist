@@ -100,16 +100,16 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
-                        Achieved the record without using hacks (however, FPS bypass is allowed, up to 360fps)
+                        si van a sugerir un nivel que este en esta lista debe de estar por lo menos verificado para que este en la lista
                     </p>
                     <p>
-                        Achieved the record on the level that is listed on the site - please check the level ID before you submit a record
+                        los niveles plataforma en esta lista no estan permitidos
                     </p>
                     <p>
-                        Have either source audio or clicks/taps in the video. Edited audio only does not count
+                        todas las duraciones (tiny/short/medium/long/xl) estan permitidas en esta lista
                     </p>
                     <p>
-                        The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. Everyplay records are exempt from this
+                        pasarse algun nivel de la chapalist en una copia esta permitido (siempre y cuando no sea una copia nerfeada)
                     </p>
                     <p>
                         The recording must also show the player hit the endwall, or the completion will be invalidated.
