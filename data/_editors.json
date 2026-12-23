@@ -1,27 +1,27 @@
 [
     {
         "role": "owner",
-        "name": "List Owner",
+        "name": "Dueño de la lista",
         "link": "https://www.youtube.com/@MyoCubo"
     },
     {
         "role": "admin",
-        "name": "List Admin",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "myo",
+        "link": "https://www.youtube.com/@MyoCubo"
     },
     {
         "role": "helper",
-        "name": "List Helper",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "myo",
+        "link": "https://www.youtube.com/@MyoCubo"
     },
     {
         "role": "trial",
-        "name": "Trial List Helper",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "myo",
+        "link": "https://www.youtube.com/@MyoCubo"
     },
     {
         "role": "dev",
-        "name": "List Coder",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "obviamente, myo",
+        "link": "https://www.youtube.com/@MyoCubo"
     }
 ]
