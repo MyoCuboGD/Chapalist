@@ -118,7 +118,7 @@ export default {
                         el nivel debe de ser humanamente posible
                     </p>
                     <p>
-                        el limite de cps requeridos en un nivel es de 16 cps
+                        el limite de cps requerido para un nivel es de 16 cps
                     </p>
                     <p>
                         Once a level falls onto the Legacy List, we accept records for it for 24 hours after it falls off, then afterwards we never accept records for said level
