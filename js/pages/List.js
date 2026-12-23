@@ -121,7 +121,7 @@ export default {
                         el limite de cps para un nivel es de 16 cps
                     </p>
                     <p>
-                        Once a level falls onto the Legacy List, we accept records for it for 24 hours after it falls off, then afterwards we never accept records for said level
+                        si el nivel que te pasaste se va a la legacy list, te quitamos los puntos que tenia el nivel (tambien te podemos quitar algunos puntos si es que el nivel que te pasaste bajo un puesto)
                     </p>
                 </div>
             </div>
