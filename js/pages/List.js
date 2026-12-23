@@ -121,7 +121,7 @@ export default {
                         el limite de cps para un nivel es de 16 cps
                     </p>
                     <p>
-                        si el nivel que te pasaste se va a la legacy list, te quitamos los puntos que tenia el nivel (tambien te podemos quitar algunos puntos si es que el nivel que te pasaste bajo un puesto)
+                        si el nivel que te pasaste se va a la legacy list, se te quitaran los puntos que tenia el nivel (tambien se te puede quitar algunos puntos si es que el nivel que te pasaste bajo un puesto)
                     </p>
                 </div>
             </div>
