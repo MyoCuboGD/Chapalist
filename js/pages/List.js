@@ -77,7 +77,7 @@ export default {
                     </table>
                 </div>
                 <div v-else class="level" style="height: 100%; justify-content: center; align-items: center;">
-                    <p>(ノಠ益ಠ)ノ彡┻━┻</p>
+                    <p>(ノಠ益ಠ)ノ彡┻━┻ MIERDA SE ROMPIO EL NIVEL XDDDDDDDDD</p>
                 </div>
             </div>
             <div class="meta-container">
@@ -98,7 +98,7 @@ export default {
                             </li>
                         </ol>
                     </template>
-                    <h3>Submission Requirements</h3>
+                    <h3>Reglas</h3>
                     <p>
                         si van a sugerir un nivel que este en esta lista debe de estar por lo menos verificado para que este en la lista
                     </p>
