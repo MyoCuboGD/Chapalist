@@ -112,13 +112,13 @@ export default {
                         pasarse algun nivel de la chapalist en una copia esta permitido (siempre y cuando no sea una copia nerfeada)
                     </p>
                     <p>
-                        The recording must also show the player hit the endwall, or the completion will be invalidated.
+                        el speedhack no esta permitido y no se debe usar para llegar a una parte mas rapido en un nivel
                     </p>
                     <p>
-                        Do not use secret routes or bug routes
+                        el nivel debe de ser humanamente posible
                     </p>
                     <p>
-                        Do not use easy modes, only a record of the unmodified level qualifies
+                        el limite de cps requeridos en un nivel es de 16 cps
                     </p>
                     <p>
                         Once a level falls onto the Legacy List, we accept records for it for 24 hours after it falls off, then afterwards we never accept records for said level
