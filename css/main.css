@@ -1,6 +1,6 @@
 :root {
     --color-background: #ff7272;
-    --color-on-background: black;
+    --color-on-background: white;
     --color-background-hover: #eee;
     --color-on-background-hover: white;
     --color-primary: #94ff82;
@@ -13,7 +13,7 @@ main.dark,
 header.dark {
     color-scheme: dark;
     --color-background: #008d8d;
-    --color-on-background: white;
+    --color-on-background: black;
     --color-background-hover: #27262c;
     --color-on-background-hover: white;
     --color-primary: #283593;
