@@ -14,5 +14,29 @@
             "percent": 100,
             "hz": 60
         },
+         {
+            "user": "MyoCuboGD",
+            "link": "",
+            "percent": 100,
+            "hz": 60
+        },
+         {
+            "user": "Tigger209",
+            "link": "",
+            "percent": 100,
+            "hz": 90
+        },
+         {
+            "user": "FacuGDPE",
+            "link": "",
+            "percent": 74,
+            "hz": 240
+        },
+         {
+            "user": "Langozta",
+            "link": "",
+            "percent": 26,
+            "hz": 240
+        }
     ]
 }
