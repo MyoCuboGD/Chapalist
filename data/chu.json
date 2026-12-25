@@ -8,5 +8,17 @@
     "percentToQualify": "20",
     "password": "Free To Copy",
     "records": [
+         {
+            "user": "MyoCuboGD",
+            "link": "https://youtu.be/fem3al3LR1Q",
+            "percent": 100,
+            "hz": 480
+        },
+         {
+            "user": "Benjanmis",
+            "link": "",
+            "percent": 68,
+            "hz": 240
+        }
     ]
 }
