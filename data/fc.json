@@ -8,5 +8,11 @@
     "percentToQualify": "34",
     "password": "Free To Copy",
     "records": [
+         {
+            "user": "Axolmite",
+            "link": "",
+            "percent": 47,
+            "hz": 240
+        }
     ]
 }
