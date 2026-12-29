@@ -8,5 +8,17 @@
     "percentToQualify": "25",
     "password": "Free To Copy",
     "records": [
+         {
+            "user": "MyoCuboGD",
+            "link": "",
+            "percent": 100,
+            "hz": 480
+        },
+         {
+            "user": "Otrigus",
+            "link": "",
+            "percent": 30,
+            "hz": 240
+        }
     ]
 }
