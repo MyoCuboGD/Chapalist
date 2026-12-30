@@ -8,5 +8,11 @@
     "percentToQualify": "20",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "OmgItsTeto",
+            "link": "",
+            "percent": 32,
+            "hz": 180
+        },
     ]
 }
