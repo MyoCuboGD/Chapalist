@@ -8,5 +8,41 @@
     "percentToQualify": "34",
     "password": "Free To Copy",
     "records": [
+         {
+            "user": "MyoCuboGD",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+         {
+            "user": "Wuasacaca3",
+            "link": "",
+            "percent": 100,
+            "hz": 240
+        },
+         {
+            "user": "Ederxpro50",
+            "link": "",
+            "percent": 74,
+            "hz": 240
+        },
+         {
+            "user": "SimonHopper",
+            "link": "",
+            "percent": 61,
+            "hz": 240
+        },
+         {
+            "user": "PanchoElProo",
+            "link": "",
+            "percent": 52,
+            "hz": 240
+        },
+         {
+            "user": "YTNikodem",
+            "link": "",
+            "percent": 35,
+            "hz": 240
+        }
     ]
 }
