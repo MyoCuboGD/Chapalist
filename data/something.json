@@ -8,5 +8,29 @@
     "percentToQualify": "25",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "MyoCuboGD",
+            "link": "",
+            "percent": 100,
+            "hz": 480
+        },
+        {
+            "user": "OmgItsTeto",
+            "link": "",
+            "percent": 97,
+            "hz": 180
+        },
+        {p
+            "user": "SoyMicropeines",
+            "link": "",
+            "percent": 35,
+            "hz": 240
+        },
+        {
+            "user": "RyuukXDDD",
+            "link": "",
+            "percent": 35,
+            "hz": 240
+        }
     ]
 }
